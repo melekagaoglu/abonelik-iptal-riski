@@ -1,5 +1,3 @@
-# abonelik-iptal-riski
-
 # Subscription Churn Prediction System
 
 A machine learning and database integration project that predicts the likelihood of customer subscription cancellation using PostgreSQL and Python.
