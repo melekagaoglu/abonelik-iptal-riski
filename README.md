@@ -69,22 +69,40 @@ git clone https://github.com/melekagaoglu/abonelik-iptal-riski.git
 cd abonelik-iptal-riski
 ```
 
-### 2. Start PostgreSQL
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Add the dataset
+
+Download the Telco Customer Churn dataset from Kaggle.
+
+Place the CSV file inside the `data/` folder and rename it to `veri.csv`.
+
+### 4. Start PostgreSQL
 
 ```bash
 docker compose up -d
 ```
 
-### 3. Run the application
+### 5. Load the dataset into PostgreSQL
 
 ```bash
-streamlit run src/app.py
+python src/yukle.py
 ```
 
-### 4. Train the models
+### 6. Train the machine learning models
 
 ```bash
 python src/egit.py
+```
+
+### 7. Run the dashboard
+
+```bash
+streamlit run src/app.py
 ```
 
 ## Limitations and Future Improvements
